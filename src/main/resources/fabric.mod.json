@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "mobile_shader_fix",
+  "version": "${version}",
+  "name": "Mobile Shader Fix",
+  "description": "A compatibility patch that removes unsupported noperspective GLSL interpolation qualifiers before Iris creates its shader pipeline.",
+  "authors": ["HackFire"],
+  "contact": {
+    "sources": "https://github.com/hackfireoffical/MobileShaderFix"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "main": ["dev.hackfire.mobileshaderfix.MobileShaderFix"]
+  },
+  "mixins": [
+    "mobile_shader_fix.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.4",
+    "iris": ">=1.12.4"
+  }
+}
