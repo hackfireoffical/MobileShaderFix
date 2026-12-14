@@ -20,7 +20,7 @@ public abstract class ExtendedShaderMixin {
         require = 1,
         remap = false
     )
-    private Map<PatchShaderType, String> mobileShaderFix$patchSources(
+    private static Map<PatchShaderType, String> mobileShaderFix$patchSources(
         Map<PatchShaderType, String> original
     ) {
         if (original == null || original.isEmpty()) {
